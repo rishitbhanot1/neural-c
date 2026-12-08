@@ -180,14 +180,14 @@ Running the compiled binary generates four files in the working directory:
 ### Windows (PowerShell)
 
 ```powershell
-gcc -O3 -march=native -Wall matrix.c operations.c activation.c img.c network.c main.c -lm -o mlpneuralc.exe
+gcc -O3 -march=native -Wall matrix.c operations.c activation.c img.c network.c export.c main.c -lm -o mlpneuralc.exe
 .\mlpneuralc.exe
 ```
 
 ### Linux / macOS
 
 ```bash
-gcc -O3 -march=native -Wall matrix.c operations.c activation.c img.c network.c main.c -lm -o mlpneuralc
+gcc -O3 -march=native -Wall matrix.c operations.c activation.c img.c network.c export.c main.c -lm -o mlpneuralc
 ./mlpneuralc
 ```
 
